@@ -1,6 +1,6 @@
 # Hi, I'm Denisse 👋
 
-**Product engineer and maker** based in Barcelona. I build high-quality digital
+**Product engineer and maker**. I build high-quality digital
 products end to end, from the user problem to architecture, backend, UI, testing
 and delivery. I also help teams perform at a high level by improving how they
 build software together.
